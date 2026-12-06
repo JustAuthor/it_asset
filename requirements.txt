@@ -1,0 +1,2 @@
+# Python 3.10+; only standard library modules (tkinter, sqlite3, csv, unittest).
+# On Linux tkinter may need the python3-tk system package.
